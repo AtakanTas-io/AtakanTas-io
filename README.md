@@ -98,6 +98,13 @@
 
 <div align="center">
 
+<!-- LIVE AUTO-SYNCED TELEMETRY HUD (UPDATED DAILY VIA GITHUB ACTIONS) -->
+<a href="https://github.com/AtakanTas-io/LeetCode-Solutions">
+  <img src="https://raw.githubusercontent.com/AtakanTas-io/AtakanTas-io/telemetry/cyber-telemetry.svg" width="100%" alt="Live Cyberpunk LeetCode & Repository Telemetry HUD" />
+</a>
+
+<br />
+
 <p>
   <img height="158" src="https://github-readme-stats.vercel.app/api?username=AtakanTas-io&show_icons=true&hide_rank=true&hide=issues,contribs&bg_color=0B1120&title_color=00F5FF&icon_color=FF2A85&text_color=E2E8F0&border_color=1E293B&border_radius=10" alt="Atakan Taş GitHub Stats" />
   <img height="158" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AtakanTas-io&layout=compact&langs_count=6&bg_color=0B1120&title_color=00F5FF&text_color=E2E8F0&border_color=1E293B&border_radius=10" alt="Top Languages" />
@@ -108,6 +115,15 @@
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AtakanTas-io/AtakanTas-io/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AtakanTas-io/AtakanTas-io/output/github-snake.svg" />
   <img alt="Animated GitHub Contribution Snake" src="https://raw.githubusercontent.com/AtakanTas-io/AtakanTas-io/output/github-snake-dark.svg" width="100%" />
+</picture>
+
+<br />
+
+<!-- 3D ISOMETRIC NEON CONTRIBUTION GRAPH (AUTO-UPDATED DAILY VIA GITHUB ACTIONS) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AtakanTas-io/AtakanTas-io/contrib-3d/profile-night-rainbow.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AtakanTas-io/AtakanTas-io/contrib-3d/profile-green-animate.svg" />
+  <img alt="3D Isometric GitHub Contribution Graph" src="https://raw.githubusercontent.com/AtakanTas-io/AtakanTas-io/contrib-3d/profile-night-rainbow.svg" width="100%" />
 </picture>
 
 <br /><br />
