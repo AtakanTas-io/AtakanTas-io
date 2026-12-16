@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 248" width="900" height="248" role="img" aria-label="Cyberpunk Tech Arsenal Matrix">
+  <defs>
+    <linearGradient id="stBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B16" />
+      <stop offset="100%" stop-color="#0B1120" />
+    </linearGradient>
+    <linearGradient id="shimmer" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="barClip1"><rect x="16" y="40" width="204" height="3" rx="1.5" /></clipPath>
+    <clipPath id="barClip2"><rect x="236" y="40" width="204" height="3" rx="1.5" /></clipPath>
+    <clipPath id="barClip3"><rect x="456" y="40" width="204" height="3" rx="1.5" /></clipPath>
+    <clipPath id="barClip4"><rect x="676" y="40" width="208" height="3" rx="1.5" /></clipPath>
+  </defs>
+
+  <style>
+    .mono { font-family: ui-monospace, 'Cascadia Code', 'Fira Code', 'Consolas', 'Courier New', monospace; }
+  </style>
+
+  <!-- Outer Frame -->
+  <rect x="1" y="1" width="898" height="246" rx="12" fill="url(#stBg)" stroke="#1E293B" stroke-width="1.3" />
+
+  <!-- Top Header -->
+  <text x="20" y="25" class="mono" font-size="11.5" font-weight="700" fill="#00F5FF" letter-spacing="1.2">// TECH_ARSENAL :: VERIFIED IN PUBLIC REPOSITORIES</text>
+  <text x="720" y="25" class="mono" font-size="10.5" fill="#64748B" letter-spacing="0.8">MODULES: 04 · ACTIVE</text>
+
+  <!-- COLUMN 1: CORE & BACKEND (Cyan) -->
+  <g>
+    <rect x="16" y="40" width="204" height="176" rx="8" fill="#0B1325" stroke="#00F5FF" stroke-opacity="0.35" stroke-width="1" />
+    <rect x="16" y="40" width="204" height="3" rx="1.5" fill="#00F5FF" />
+    <g clip-path="url(#barClip1)">
+      <rect x="-40" y="40" width="60" height="3" fill="url(#shimmer)">
+        <animate attributeName="x" from="-50" to="240" dur="3.6s" repeatCount="indefinite" />
+      </rect>
+    </g>
+    <text x="28" y="64" class="mono" font-size="11" font-weight="800" fill="#00F5FF" letter-spacing="0.7">01 // BACKEND &amp; CODE</text>
+
+    <g class="mono" font-size="11" font-weight="600">
+      <rect x="28" y="76" width="84" height="26" rx="4" fill="#0F1F3A" stroke="#00F5FF" stroke-opacity="0.35" />
+      <text x="70" y="93" text-anchor="middle" fill="#E2F8FF">Python</text>
+
+      <rect x="120" y="76" width="88" height="26" rx="4" fill="#0F1F3A" stroke="#00F5FF" stroke-opacity="0.35" />
+      <text x="164" y="93" text-anchor="middle" fill="#E2F8FF">FastAPI</text>
+
+      <rect x="28" y="110" width="84" height="26" rx="4" fill="#0F1F3A" stroke="#00F5FF" stroke-opacity="0.35" />
+      <text x="70" y="127" text-anchor="middle" fill="#E2F8FF">SQLite</text>
+
+      <rect x="120" y="110" width="88" height="26" rx="4" fill="#0F1F3A" stroke="#00F5FF" stroke-opacity="0.35" />
+      <text x="164" y="127" text-anchor="middle" fill="#E2F8FF">MySQL</text>
+
+      <rect x="28" y="144" width="84" height="26" rx="4" fill="#0F1F3A" stroke="#00F5FF" stroke-opacity="0.35" />
+      <text x="70" y="161" text-anchor="middle" fill="#E2F8FF">JS / HTML</text>
+
+      <rect x="120" y="144" width="88" height="26" rx="4" fill="#0F1F3A" stroke="#00F5FF" stroke-opacity="0.35" />
+      <text x="164" y="161" text-anchor="middle" fill="#E2F8FF">PowerShell</text>
+
+      <rect x="28" y="178" width="180" height="26" rx="4" fill="#0A172B" stroke="#00F5FF" stroke-opacity="0.25" />
+      <text x="118" y="195" text-anchor="middle" fill="#7DF9FF" font-size="10.5">REST APIs · CLI Tools</text>
+    </g>
+  </g>
+
+  <!-- COLUMN 2: NETWORK & SYSTEMS (Emerald) -->
+  <g>
+    <rect x="236" y="40" width="204" height="176" rx="8" fill="#0B1325" stroke="#00FF9D" stroke-opacity="0.35" stroke-width="1" />
+    <rect x="236" y="40" width="204" height="3" rx="1.5" fill="#00FF9D" />
+    <g clip-path="url(#barClip2)">
+      <rect x="180" y="40" width="60" height="3" fill="url(#shimmer)">
+        <animate attributeName="x" from="170" to="460" dur="3.6s" begin="0.9s" repeatCount="indefinite" />
+      </rect>
+    </g>
+    <text x="248" y="64" class="mono" font-size="11" font-weight="800" fill="#00FF9D" letter-spacing="0.7">02 // NETOPS &amp; SYS</text>
+
+    <g class="mono" font-size="11" font-weight="600">
+      <rect x="248" y="76" width="84" height="26" rx="4" fill="#0B2220" stroke="#00FF9D" stroke-opacity="0.35" />
+      <text x="290" y="93" text-anchor="middle" fill="#DCFCE7">SNMP</text>
+
+      <rect x="340" y="76" width="88" height="26" rx="4" fill="#0B2220" stroke="#00FF9D" stroke-opacity="0.35" />
+      <text x="384" y="93" text-anchor="middle" fill="#DCFCE7">WMI/WinRM</text>
+
+      <rect x="248" y="110" width="84" height="26" rx="4" fill="#0B2220" stroke="#00FF9D" stroke-opacity="0.35" />
+      <text x="290" y="127" text-anchor="middle" fill="#DCFCE7">Nmap/ARP</text>
+
+      <rect x="340" y="110" width="88" height="26" rx="4" fill="#0B2220" stroke="#00FF9D" stroke-opacity="0.35" />
+      <text x="384" y="127" text-anchor="middle" fill="#DCFCE7">IPAM</text>
+
+      <rect x="248" y="144" width="84" height="26" rx="4" fill="#0B2220" stroke="#00FF9D" stroke-opacity="0.35" />
+      <text x="290" y="161" text-anchor="middle" fill="#DCFCE7">Linux</text>
+
+      <rect x="340" y="144" width="88" height="26" rx="4" fill="#0B2220" stroke="#00FF9D" stroke-opacity="0.35" />
+      <text x="384" y="161" text-anchor="middle" fill="#DCFCE7">mDNS/SSDP</text>
+
+      <rect x="248" y="178" width="180" height="26" rx="4" fill="#091A18" stroke="#00FF9D" stroke-opacity="0.25" />
+      <text x="338" y="195" text-anchor="middle" fill="#7EE787" font-size="10.5">Cisco / Juniper · NCM Diff</text>
+    </g>
+  </g>
+
+  <!-- COLUMN 3: CYBERSECURITY & QA (Magenta) -->
+  <g>
+    <rect x="456" y="40" width="204" height="176" rx="8" fill="#0B1325" stroke="#FF2A85" stroke-opacity="0.38" stroke-width="1" />
+    <rect x="456" y="40" width="204" height="3" rx="1.5" fill="#FF2A85" />
+    <g clip-path="url(#barClip3)">
+      <rect x="400" y="40" width="60" height="3" fill="url(#shimmer)">
+        <animate attributeName="x" from="390" to="680" dur="3.6s" begin="1.8s" repeatCount="indefinite" />
+      </rect>
+    </g>
+    <text x="468" y="64" class="mono" font-size="11" font-weight="800" fill="#FF2A85" letter-spacing="0.7">03 // SECURITY &amp; QA</text>
+
+    <g class="mono" font-size="11" font-weight="600">
+      <rect x="468" y="76" width="84" height="26" rx="4" fill="#270E21" stroke="#FF2A85" stroke-opacity="0.38" />
+      <text x="510" y="93" text-anchor="middle" fill="#FFE4F0">RBAC</text>
+
+      <rect x="560" y="76" width="88" height="26" rx="4" fill="#270E21" stroke="#FF2A85" stroke-opacity="0.38" />
+      <text x="604" y="93" text-anchor="middle" fill="#FFE4F0">Rate Limit</text>
+
+      <rect x="468" y="110" width="84" height="26" rx="4" fill="#270E21" stroke="#FF2A85" stroke-opacity="0.38" />
+      <text x="510" y="127" text-anchor="middle" fill="#FFE4F0">pytest</text>
+
+      <rect x="560" y="110" width="88" height="26" rx="4" fill="#270E21" stroke="#FF2A85" stroke-opacity="0.38" />
+      <text x="604" y="127" text-anchor="middle" fill="#FFE4F0">GH Actions</text>
+
+      <rect x="468" y="144" width="84" height="26" rx="4" fill="#270E21" stroke="#FF2A85" stroke-opacity="0.38" />
+      <text x="510" y="161" text-anchor="middle" fill="#FFE4F0">Auth Lab</text>
+
+      <rect x="560" y="144" width="88" height="26" rx="4" fill="#270E21" stroke="#FF2A85" stroke-opacity="0.38" />
+      <text x="604" y="161" text-anchor="middle" fill="#FFE4F0">Sec Lint</text>
+
+      <rect x="468" y="178" width="180" height="26" rx="4" fill="#1D0B18" stroke="#FF2A85" stroke-opacity="0.28" />
+      <text x="558" y="195" text-anchor="middle" fill="#FF7AB6" font-size="10.5">CI Matrix · Defensive Ops</text>
+    </g>
+  </g>
+
+  <!-- COLUMN 4: AI & PLATFORM (Purple) -->
+  <g>
+    <rect x="676" y="40" width="208" height="176" rx="8" fill="#0B1325" stroke="#A855F7" stroke-opacity="0.38" stroke-width="1" />
+    <rect x="676" y="40" width="208" height="3" rx="1.5" fill="#A855F7" />
+    <g clip-path="url(#barClip4)">
+      <rect x="620" y="40" width="60" height="3" fill="url(#shimmer)">
+        <animate attributeName="x" from="610" to="900" dur="3.6s" begin="2.7s" repeatCount="indefinite" />
+      </rect>
+    </g>
+    <text x="688" y="64" class="mono" font-size="11" font-weight="800" fill="#C084FC" letter-spacing="0.7">04 // AI &amp; PLATFORM</text>
+
+    <g class="mono" font-size="11" font-weight="600">
+      <rect x="688" y="76" width="88" height="26" rx="4" fill="#1C1130" stroke="#A855F7" stroke-opacity="0.38" />
+      <text x="732" y="93" text-anchor="middle" fill="#F3E8FF">GenAI SDK</text>
+
+      <rect x="784" y="76" width="88" height="26" rx="4" fill="#1C1130" stroke="#A855F7" stroke-opacity="0.38" />
+      <text x="828" y="93" text-anchor="middle" fill="#F3E8FF">Streamlit</text>
+
+      <rect x="688" y="110" width="88" height="26" rx="4" fill="#1C1130" stroke="#A855F7" stroke-opacity="0.38" />
+      <text x="732" y="127" text-anchor="middle" fill="#F3E8FF">PyWebView</text>
+
+      <rect x="784" y="110" width="88" height="26" rx="4" fill="#1C1130" stroke="#A855F7" stroke-opacity="0.38" />
+      <text x="828" y="127" text-anchor="middle" fill="#F3E8FF">Git/GitHub</text>
+
+      <rect x="688" y="144" width="88" height="26" rx="4" fill="#1C1130" stroke="#A855F7" stroke-opacity="0.38" />
+      <text x="732" y="161" text-anchor="middle" fill="#F3E8FF">VS Code</text>
+
+      <rect x="784" y="144" width="88" height="26" rx="4" fill="#1C1130" stroke="#A855F7" stroke-opacity="0.38" />
+      <text x="828" y="161" text-anchor="middle" fill="#F3E8FF">Netlify</text>
+
+      <rect x="688" y="178" width="184" height="26" rx="4" fill="#150D24" stroke="#A855F7" stroke-opacity="0.28" />
+      <text x="780" y="195" text-anchor="middle" fill="#D8B4FE" font-size="10.5">OCR · Media Automation</text>
+    </g>
+  </g>
+
+  <!-- Bottom Telemetry Strip -->
+  <text x="20" y="236" class="mono" font-size="9.5" fill="#64748B" letter-spacing="0.8">
+    VERIFICATION: ALL LISTED TECHNOLOGIES BACKED BY PUBLIC REPOSITORIES
+  </text>
+  <g transform="translate(768, 228)">
+    <rect x="0" y="0" width="18" height="5" rx="1.5" fill="#00F5FF"><animate attributeName="opacity" values="1;0.3;1" dur="1.6s" begin="0s" repeatCount="indefinite"/></rect>
+    <rect x="23" y="0" width="18" height="5" rx="1.5" fill="#00FF9D"><animate attributeName="opacity" values="1;0.3;1" dur="1.6s" begin="0.3s" repeatCount="indefinite"/></rect>
+    <rect x="46" y="0" width="18" height="5" rx="1.5" fill="#FF2A85"><animate attributeName="opacity" values="1;0.3;1" dur="1.6s" begin="0.6s" repeatCount="indefinite"/></rect>
+    <rect x="69" y="0" width="18" height="5" rx="1.5" fill="#A855F7"><animate attributeName="opacity" values="1;0.3;1" dur="1.6s" begin="0.9s" repeatCount="indefinite"/></rect>
+    <rect x="92" y="0" width="18" height="5" rx="1.5" fill="#FFB800"><animate attributeName="opacity" values="1;0.3;1" dur="1.6s" begin="1.2s" repeatCount="indefinite"/></rect>
+  </g>
+</svg>

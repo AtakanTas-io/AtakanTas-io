@@ -1,0 +1,311 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 310" width="900" height="310" role="img" aria-label="Atakan Taş — Cyberpunk Network Automation and Cybersecurity Banner">
+  <defs>
+    <!-- Canvas & Glows -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050814" />
+      <stop offset="55%" stop-color="#090F20" />
+      <stop offset="100%" stop-color="#0C081C" />
+    </linearGradient>
+
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5FF" stop-opacity="0.85" />
+      <stop offset="50%" stop-color="#9D4EDD" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#FF2A85" stop-opacity="0.85" />
+    </linearGradient>
+
+    <radialGradient id="cyanAura" cx="25%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#00F5FF" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#00F5FF" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="magentaAura" cx="84%" cy="52%" r="42%">
+      <stop offset="0%" stop-color="#FF2A85" stop-opacity="0.15" />
+      <stop offset="60%" stop-color="#9D4EDD" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#FF2A85" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="sweepGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00F5FF" stop-opacity="0.48" />
+      <stop offset="70%" stop-color="#00F5FF" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#00F5FF" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="scanBeam" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00F5FF" stop-opacity="0" />
+      <stop offset="50%" stop-color="#00F5FF" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#00F5FF" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="65%" stop-color="#E2F8FF" />
+      <stop offset="100%" stop-color="#7DF9FF" />
+    </linearGradient>
+
+    <pattern id="cyberGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#00F5FF" stroke-opacity="0.065" stroke-width="1" />
+    </pattern>
+
+    <filter id="neonGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.8" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <clipPath id="frameClip">
+      <rect x="1" y="1" width="898" height="308" rx="14" />
+    </clipPath>
+
+    <clipPath id="radarClip">
+      <circle cx="742" cy="162" r="95" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono { font-family: ui-monospace, 'Cascadia Code', 'Fira Code', 'Consolas', 'Courier New', monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+
+    @keyframes glitchCyan {
+      0%, 84%, 100% { transform: translate(0, 0); opacity: 0; }
+      86% { transform: translate(-3px, -1px); opacity: 0.75; }
+      88% { transform: translate(2px, 1px); opacity: 0.5; }
+      90% { transform: translate(-2px, 0); opacity: 0.85; }
+      92% { transform: translate(0, 0); opacity: 0; }
+    }
+    @keyframes glitchMagenta {
+      0%, 84%, 100% { transform: translate(0, 0); opacity: 0; }
+      86% { transform: translate(3px, 1px); opacity: 0.75; }
+      88% { transform: translate(-2px, -1px); opacity: 0.45; }
+      90% { transform: translate(2px, 0); opacity: 0.85; }
+      92% { transform: translate(0, 0); opacity: 0; }
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    .g-cyan { animation: glitchCyan 4.6s infinite; }
+    .g-mag { animation: glitchMagenta 4.6s infinite; }
+    .cursor { animation: blink 1.05s step-end infinite; }
+    .p-dot { animation: pulseDot 2s ease-in-out infinite; }
+  </style>
+
+  <!-- Main Clipped Canvas -->
+  <g clip-path="url(#frameClip)">
+    <rect x="0" y="0" width="900" height="310" fill="url(#bgGrad)" />
+    <rect x="0" y="0" width="900" height="310" fill="url(#cyberGrid)" />
+    <rect x="0" y="0" width="900" height="310" fill="url(#cyanAura)" />
+    <rect x="0" y="0" width="900" height="310" fill="url(#magentaAura)" />
+
+    <!-- Subtle Decorative Circuit Traces -->
+    <path d="M 0 264 L 180 264 L 202 286 L 560 286" fill="none" stroke="#00F5FF" stroke-opacity="0.14" stroke-width="1" />
+    <path d="M 598 46 L 620 68 L 900 68" fill="none" stroke="#FF2A85" stroke-opacity="0.14" stroke-width="1" />
+
+    <!-- Animated Vertical Scanline -->
+    <rect x="0" y="-36" width="900" height="36" fill="url(#scanBeam)">
+      <animate attributeName="y" from="-40" to="320" dur="5.8s" repeatCount="indefinite" />
+    </rect>
+  </g>
+
+  <!-- Outer Neon Border -->
+  <rect x="1.2" y="1.2" width="897.6" height="307.6" rx="14" fill="none" stroke="url(#borderGrad)" stroke-width="1.5" />
+
+  <!-- Sci-Fi HUD Corner Brackets -->
+  <g stroke-width="2.4" fill="none" filter="url(#neonGlow)">
+    <path d="M 14 34 L 14 14 L 38 14" stroke="#00F5FF" />
+    <path d="M 862 14 L 886 14 L 886 34" stroke="#FF2A85" />
+    <path d="M 14 276 L 14 296 L 38 296" stroke="#FF2A85" />
+    <path d="M 862 296 L 886 296 L 886 276" stroke="#00F5FF" />
+  </g>
+
+  <!-- Top Telemetry Header Strip -->
+  <g>
+    <line x1="28" y1="46" x2="872" y2="46" stroke="#1E293B" stroke-width="1" />
+    <!-- Pulsing Online Beacon -->
+    <circle cx="42" cy="30" r="4" fill="#00FF9D" filter="url(#neonGlow)" />
+    <circle cx="42" cy="30" r="4" fill="none" stroke="#00FF9D" stroke-width="1.2">
+      <animate attributeName="r" from="4" to="11" dur="2.2s" repeatCount="indefinite" />
+      <animate attributeName="opacity" from="0.85" to="0" dur="2.2s" repeatCount="indefinite" />
+    </circle>
+
+    <text x="56" y="34" class="mono" font-size="11" font-weight="700" fill="#00FF9D" letter-spacing="1.2">ONLINE</text>
+    <text x="114" y="34" class="mono" font-size="11" fill="#475569">//</text>
+    <text x="134" y="34" class="mono" font-size="11" fill="#00F5FF" letter-spacing="1">SYS::NETOPS_SEC_SHELL</text>
+
+    <text x="615" y="34" class="mono" font-size="10.5" fill="#64748B" letter-spacing="0.8">NODE: TR-33 // MERSIN</text>
+    <text x="772" y="34" class="mono" font-size="10.5" fill="#FF2A85" letter-spacing="0.8">[SEC_MODE: ON]</text>
+  </g>
+
+  <!-- LEFT / CENTER HERO IDENTITY -->
+  <g>
+    <!-- Pre-tag -->
+    <text x="42" y="80" class="mono" font-size="11.5" font-weight="600" fill="#FF2A85" letter-spacing="1.8">&gt; OPERATOR PROFILE // @ATAKANTAS-IO</text>
+
+    <!-- Glitch Layers for Name -->
+    <text x="42" y="132" class="mono g-cyan" font-size="46" font-weight="800" fill="#00F5FF" letter-spacing="2">ATAKAN TAŞ</text>
+    <text x="42" y="132" class="mono g-mag" font-size="46" font-weight="800" fill="#FF2A85" letter-spacing="2">ATAKAN TAŞ</text>
+    <text x="42" y="132" class="mono" font-size="46" font-weight="800" fill="url(#nameGrad)" letter-spacing="2">ATAKAN TAŞ</text>
+
+    <!-- Terminal Command Strip -->
+    <rect x="42" y="150" width="546" height="36" rx="6" fill="#0B1325" stroke="#00F5FF" stroke-opacity="0.35" stroke-width="1" />
+    <rect x="42" y="150" width="4" height="36" rx="2" fill="#00F5FF" />
+    <text x="58" y="173" class="mono" font-size="13.5" font-weight="600" fill="#00FF9D">root@atakan</text>
+    <text x="149" y="173" class="mono" font-size="13.5" fill="#64748B">:~$</text>
+    <text x="180" y="173" class="mono" font-size="13.5" fill="#E2E8F0">./netops --build NetMon --sec-audit</text>
+    <rect x="467" y="160" width="9" height="16" rx="1.5" fill="#00F5FF" class="cursor" />
+
+    <!-- Role Subtitle -->
+    <text x="42" y="213" class="sans" font-size="13.5" font-weight="500" fill="#CBD5E1">
+      CS Senior @ Çukurova University  ·  Network &amp; Systems Intern @ Seçil Kauçuk IT
+    </text>
+
+    <!-- Focus Cyber Pills -->
+    <g class="mono" font-size="10.5" font-weight="700" letter-spacing="0.5">
+      <!-- Pill 1 -->
+      <rect x="42" y="232" width="144" height="26" rx="5" fill="#0A192F" stroke="#00F5FF" stroke-opacity="0.6" stroke-width="1" />
+      <circle cx="55" cy="245" r="3" fill="#00F5FF" class="p-dot" />
+      <text x="65" y="249" fill="#7DF9FF">PYTHON / FASTAPI</text>
+
+      <!-- Pill 2 -->
+      <rect x="195" y="232" width="162" height="26" rx="5" fill="#0B1F1C" stroke="#00FF9D" stroke-opacity="0.6" stroke-width="1" />
+      <circle cx="208" cy="245" r="3" fill="#00FF9D" class="p-dot" />
+      <text x="218" y="249" fill="#7EE787">NETWORK AUTOMATION</text>
+
+      <!-- Pill 3 -->
+      <rect x="366" y="232" width="128" height="26" rx="5" fill="#230C1E" stroke="#FF2A85" stroke-opacity="0.65" stroke-width="1" />
+      <circle cx="379" cy="245" r="3" fill="#FF2A85" class="p-dot" />
+      <text x="389" y="249" fill="#FF7AB6">CYBERSECURITY</text>
+
+      <!-- Pill 4 -->
+      <rect x="503" y="232" width="94" height="26" rx="5" fill="#1A102B" stroke="#A855F7" stroke-opacity="0.65" stroke-width="1" />
+      <circle cx="516" cy="245" r="3" fill="#A855F7" class="p-dot" />
+      <text x="526" y="249" fill="#D8B4FE">AI / HCI</text>
+    </g>
+
+    <!-- Bottom Left Telemetry Line -->
+    <text x="42" y="282" class="mono" font-size="10" fill="#64748B" letter-spacing="0.9">
+      NETMON::AGENTLESS  |  SNMP · WMI · IPAM · RBAC  |  PORTFOLIO: TASATAKAN.NETLIFY.APP
+    </text>
+  </g>
+
+  <!-- RIGHT CYBER RADAR & LIVE NETWORK TOPOLOGY HUD -->
+  <g>
+    <!-- Radar Backing Dish -->
+    <circle cx="742" cy="162" r="95" fill="#060D1C" stroke="#00F5FF" stroke-opacity="0.35" stroke-width="1.3" />
+    <circle cx="742" cy="162" r="68" fill="none" stroke="#00F5FF" stroke-opacity="0.2" stroke-width="1" stroke-dasharray="3 3" />
+    <circle cx="742" cy="162" r="40" fill="none" stroke="#00F5FF" stroke-opacity="0.2" stroke-width="1" />
+    <circle cx="742" cy="162" r="14" fill="none" stroke="#FF2A85" stroke-opacity="0.35" stroke-width="1" />
+
+    <!-- Rotating Outer Telemetry Ring -->
+    <circle cx="742" cy="162" r="103" fill="none" stroke="#00F5FF" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="16 10 4 10">
+      <animateTransform attributeName="transform" type="rotate" from="360 742 162" to="0 742 162" dur="26s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Crosshair Axes -->
+    <line x1="642" y1="162" x2="842" y2="162" stroke="#00F5FF" stroke-opacity="0.18" stroke-width="1" />
+    <line x1="742" y1="62" x2="742" y2="262" stroke="#00F5FF" stroke-opacity="0.18" stroke-width="1" />
+
+    <!-- Rotating Radar Sweep Wedge (Clipped to Radar Circle) -->
+    <g clip-path="url(#radarClip)">
+      <g>
+        <path d="M 742 162 L 742 66 A 96 96 0 0 1 826 114 Z" fill="url(#sweepGrad)" />
+        <line x1="742" y1="162" x2="742" y2="66" stroke="#00F5FF" stroke-width="2" filter="url(#neonGlow)" />
+        <animateTransform attributeName="transform" type="rotate" from="0 742 162" to="360 742 162" dur="4.2s" repeatCount="indefinite" />
+      </g>
+    </g>
+
+    <!-- Network Topology Links inside Radar -->
+    <g stroke-width="1.15" stroke-opacity="0.55">
+      <line x1="742" y1="162" x2="698" y2="118" stroke="#00F5FF" />
+      <line x1="742" y1="162" x2="794" y2="122" stroke="#00FF9D" />
+      <line x1="742" y1="162" x2="788" y2="205" stroke="#FF2A85" />
+      <line x1="742" y1="162" x2="690" y2="200" stroke="#A855F7" />
+      <line x1="698" y1="118" x2="794" y2="122" stroke="#00F5FF" stroke-opacity="0.3" stroke-dasharray="3 3" />
+    </g>
+
+    <!-- Animated Data Packets Travelling Along Topology -->
+    <circle r="3" fill="#00F5FF" filter="url(#neonGlow)">
+      <animateMotion dur="2.1s" repeatCount="indefinite" path="M 698 118 L 742 162 L 794 122" />
+    </circle>
+    <circle r="3" fill="#FF2A85" filter="url(#neonGlow)">
+      <animateMotion dur="2.6s" repeatCount="indefinite" path="M 788 205 L 742 162 L 690 200" />
+    </circle>
+    <circle r="2.6" fill="#00FF9D" filter="url(#neonGlow)">
+      <animateMotion dur="3.1s" repeatCount="indefinite" path="M 794 122 L 698 118 L 742 162" />
+    </circle>
+
+    <!-- Topology Nodes & Sonar Blip Rings -->
+    <!-- Center Core -->
+    <circle cx="742" cy="162" r="5" fill="#00F5FF" filter="url(#neonGlow)" />
+    <circle cx="742" cy="162" r="5" fill="none" stroke="#00F5FF" stroke-width="1.2">
+      <animate attributeName="r" from="5" to="17" dur="2.4s" repeatCount="indefinite" />
+      <animate attributeName="opacity" from="0.9" to="0" dur="2.4s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Node 1: Cyan -->
+    <circle cx="698" cy="118" r="4" fill="#00F5FF" filter="url(#neonGlow)" />
+    <circle cx="698" cy="118" r="4" fill="none" stroke="#00F5FF" stroke-width="1">
+      <animate attributeName="r" from="4" to="14" dur="4.2s" begin="3.6s" repeatCount="indefinite" />
+      <animate attributeName="opacity" from="0.85" to="0" dur="4.2s" begin="3.6s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Node 2: Emerald -->
+    <circle cx="794" cy="122" r="4" fill="#00FF9D" filter="url(#neonGlow)" />
+    <circle cx="794" cy="122" r="4" fill="none" stroke="#00FF9D" stroke-width="1">
+      <animate attributeName="r" from="4" to="15" dur="4.2s" begin="0.6s" repeatCount="indefinite" />
+      <animate attributeName="opacity" from="0.85" to="0" dur="4.2s" begin="0.6s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Node 3: Magenta Alert Blip -->
+    <circle cx="788" cy="205" r="4.2" fill="#FF2A85" filter="url(#neonGlow)" />
+    <circle cx="788" cy="205" r="4.2" fill="none" stroke="#FF2A85" stroke-width="1.2">
+      <animate attributeName="r" from="4" to="18" dur="4.2s" begin="1.6s" repeatCount="indefinite" />
+      <animate attributeName="opacity" from="0.95" to="0" dur="4.2s" begin="1.6s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Node 4: Purple -->
+    <circle cx="690" cy="200" r="3.8" fill="#A855F7" filter="url(#neonGlow)" />
+    <circle cx="690" cy="200" r="3.8" fill="none" stroke="#A855F7" stroke-width="1">
+      <animate attributeName="r" from="4" to="14" dur="4.2s" begin="2.7s" repeatCount="indefinite" />
+      <animate attributeName="opacity" from="0.85" to="0" dur="4.2s" begin="2.7s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Radar Bottom Status & Live Equalizer Bars -->
+    <text x="646" y="282" class="mono" font-size="10" fill="#00F5FF" letter-spacing="0.8">NETMON RADAR // LIVE</text>
+    <g transform="translate(794, 270)">
+      <rect x="0" y="6" width="4" height="8" rx="1" fill="#00F5FF">
+        <animate attributeName="height" values="4;12;6;11;4" dur="1.3s" repeatCount="indefinite" />
+        <animate attributeName="y" values="10;2;8;3;10" dur="1.3s" repeatCount="indefinite" />
+      </rect>
+      <rect x="7" y="4" width="4" height="10" rx="1" fill="#00FF9D">
+        <animate attributeName="height" values="10;5;13;4;10" dur="1.1s" repeatCount="indefinite" />
+        <animate attributeName="y" values="4;9;1;10;4" dur="1.1s" repeatCount="indefinite" />
+      </rect>
+      <rect x="14" y="2" width="4" height="12" rx="1" fill="#FF2A85">
+        <animate attributeName="height" values="6;13;4;12;6" dur="1.5s" repeatCount="indefinite" />
+        <animate attributeName="y" values="8;1;10;2;8" dur="1.5s" repeatCount="indefinite" />
+      </rect>
+      <rect x="21" y="5" width="4" height="9" rx="1" fill="#A855F7">
+        <animate attributeName="height" values="11;4;10;6;11" dur="1.2s" repeatCount="indefinite" />
+        <animate attributeName="y" values="3;10;4;8;3" dur="1.2s" repeatCount="indefinite" />
+      </rect>
+      <rect x="28" y="7" width="4" height="7" rx="1" fill="#00F5FF">
+        <animate attributeName="height" values="5;11;7;13;5" dur="1.4s" repeatCount="indefinite" />
+        <animate attributeName="y" values="9;3;7;1;9" dur="1.4s" repeatCount="indefinite" />
+      </rect>
+    </g>
+  </g>
+</svg>

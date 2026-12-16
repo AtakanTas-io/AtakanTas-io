@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 176" width="440" height="176" role="img" aria-label="PythonLibrary Project Card">
+  <defs>
+    <linearGradient id="plBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070C18" />
+      <stop offset="100%" stop-color="#0B1722" />
+    </linearGradient>
+    <filter id="plGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.2" result="b" />
+      <feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+  </defs>
+  <style>
+    .mono { font-family: ui-monospace, 'Cascadia Code', 'Fira Code', 'Consolas', 'Courier New', monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+  </style>
+
+  <rect x="1.2" y="1.2" width="437.6" height="173.6" rx="11" fill="url(#plBg)" stroke="#00FF9D" stroke-opacity="0.48" stroke-width="1.3" />
+  <rect x="1.2" y="1.2" width="437.6" height="3.2" rx="1.6" fill="#00FF9D" />
+
+  <!-- Header Row -->
+  <circle cx="24" cy="28" r="3.5" fill="#00FF9D" filter="url(#plGlow)">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite" />
+  </circle>
+  <text x="36" y="31.5" class="mono" font-size="10" font-weight="700" fill="#7EE787" letter-spacing="0.9">CLI TOOLKIT // MODULAR</text>
+  <text x="418" y="31.5" text-anchor="end" class="mono" font-size="10" fill="#475569">[02]</text>
+
+  <!-- Title -->
+  <text x="20" y="60" class="mono" font-size="19" font-weight="800" fill="#FFFFFF">PythonLibrary</text>
+
+  <!-- Description -->
+  <g class="sans" font-size="12" fill="#CBD5E1">
+    <text x="20" y="84">Modular, tested Python automation library &amp; CLI</text>
+    <text x="20" y="102">for PDF/OCR conversion, AI background removal,</text>
+    <text x="20" y="120">image optimization &amp; network/security utilities.</text>
+  </g>
+
+  <!-- Bottom Row: Pills + CTA -->
+  <g class="mono" font-size="9.5" font-weight="700">
+    <rect x="20" y="138" width="60" height="22" rx="4" fill="#0A2220" stroke="#00FF9D" stroke-opacity="0.45" />
+    <text x="50" y="152.5" text-anchor="middle" fill="#7EE787">PYTHON</text>
+
+    <rect x="86" y="138" width="40" height="22" rx="4" fill="#0A2220" stroke="#00FF9D" stroke-opacity="0.45" />
+    <text x="106" y="152.5" text-anchor="middle" fill="#7EE787">CLI</text>
+
+    <rect x="132" y="138" width="68" height="22" rx="4" fill="#0D1E36" stroke="#00F5FF" stroke-opacity="0.45" />
+    <text x="166" y="152.5" text-anchor="middle" fill="#7DF9FF">PDF / OCR</text>
+
+    <rect x="206" y="138" width="60" height="22" rx="4" fill="#0D1E36" stroke="#00F5FF" stroke-opacity="0.45" />
+    <text x="236" y="152.5" text-anchor="middle" fill="#7DF9FF">PYTEST</text>
+
+    <text x="418" y="153" text-anchor="end" font-size="10.5" fill="#00FF9D">OPEN REPO →</text>
+  </g>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 112" width="900" height="112" role="img" aria-label="Cyberpunk Animated Signal Footer">
+  <defs>
+    <linearGradient id="fBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#050814" />
+      <stop offset="50%" stop-color="#0A1022" />
+      <stop offset="100%" stop-color="#110920" />
+    </linearGradient>
+    <linearGradient id="fBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5FF" stop-opacity="0.7" />
+      <stop offset="50%" stop-color="#9D4EDD" stop-opacity="0.5" />
+      <stop offset="100%" stop-color="#FF2A85" stop-opacity="0.7" />
+    </linearGradient>
+    <linearGradient id="waveCyan" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00F5FF" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#00F5FF" stop-opacity="0.02" />
+    </linearGradient>
+    <linearGradient id="waveMag" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FF2A85" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#FF2A85" stop-opacity="0.02" />
+    </linearGradient>
+    <clipPath id="fClip"><rect x="1" y="1" width="898" height="110" rx="12" /></clipPath>
+  </defs>
+  <style>
+    .mono { font-family: ui-monospace, 'Cascadia Code', 'Fira Code', 'Consolas', 'Courier New', monospace; }
+  </style>
+
+  <g clip-path="url(#fClip)">
+    <rect x="0" y="0" width="900" height="112" fill="url(#fBg)" />
+
+    <!-- Animated Looping Wave 1 (Cyan) -->
+    <g>
+      <path d="M 0 74 Q 75 50 150 74 T 300 74 T 450 74 T 600 74 T 750 74 T 900 74 T 1050 74 T 1200 74 L 1200 116 L 0 116 Z"
+            fill="url(#waveCyan)" stroke="#00F5FF" stroke-opacity="0.55" stroke-width="1.3" />
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-300 0" dur="6.5s" repeatCount="indefinite" />
+    </g>
+
+    <!-- Animated Looping Wave 2 (Magenta) -->
+    <g>
+      <path d="M 0 82 Q 75 62 150 82 T 300 82 T 450 82 T 600 82 T 750 82 T 900 82 T 1050 82 T 1200 82 L 1200 116 L 0 116 Z"
+            fill="url(#waveMag)" stroke="#FF2A85" stroke-opacity="0.5" stroke-width="1.2" />
+      <animateTransform attributeName="transform" type="translate" from="-300 0" to="0 0" dur="8.5s" repeatCount="indefinite" />
+    </g>
+  </g>
+
+  <rect x="1.2" y="1.2" width="897.6" height="109.6" rx="12" fill="none" stroke="url(#fBorder)" stroke-width="1.3" />
+
+  <!-- Text Overlay -->
+  <text x="450" y="36" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#00F5FF" letter-spacing="1.6">
+    // END OF TRANSMISSION · OPEN TO BACKEND, NETOPS &amp; CYBERSECURITY COLLABORATIONS
+  </text>
+  <text x="450" y="58" text-anchor="middle" class="mono" font-size="10.5" fill="#94A3B8" letter-spacing="1">
+    ATAKAN TAŞ · ÇUKUROVA UNIV CS · TASATAKAN.NETLIFY.APP · LINKEDIN / ATAKAN-TAŞ
+  </text>
+  <text x="450" y="96" text-anchor="middle" class="mono" font-size="9" fill="#64748B" letter-spacing="0.8">
+    ALL PROFILE CLAIMS ARE GROUNDED IN VERIFIED PUBLIC REPOSITORIES
+  </text>
+</svg>

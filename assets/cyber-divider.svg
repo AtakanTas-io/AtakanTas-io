@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 26" width="900" height="26" role="img" aria-label="Cyberpunk animated divider">
+  <defs>
+    <linearGradient id="divLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5FF" stop-opacity="0" />
+      <stop offset="20%" stop-color="#00F5FF" stop-opacity="0.55" />
+      <stop offset="50%" stop-color="#FF2A85" stop-opacity="0.85" />
+      <stop offset="80%" stop-color="#00F5FF" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#00F5FF" stop-opacity="0" />
+    </linearGradient>
+    <filter id="dGlow" x="-40%" y="-80%" width="180%" height="260%">
+      <feGaussianBlur stdDeviation="2.5" result="b" />
+      <feMerge>
+        <feMergeNode in="b" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Circuit Track -->
+  <path d="M 10 13 L 385 13 L 398 7 L 432 7 L 440 13 L 460 13 L 468 19 L 502 19 L 515 13 L 890 13"
+        fill="none" stroke="url(#divLine)" stroke-width="1.4" />
+
+  <!-- Racing Neon Pulses -->
+  <circle r="2.8" fill="#00F5FF" filter="url(#dGlow)">
+    <animateMotion dur="3.4s" repeatCount="indefinite" path="M 450 13 L 440 13 L 432 7 L 398 7 L 385 13 L 10 13" />
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="3.4s" repeatCount="indefinite" />
+  </circle>
+  <circle r="2.8" fill="#FF2A85" filter="url(#dGlow)">
+    <animateMotion dur="3.4s" repeatCount="indefinite" path="M 450 13 L 460 13 L 468 19 L 502 19 L 515 13 L 890 13" />
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="3.4s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Center Diamond Core -->
+  <polygon points="450,5 458,13 450,21 442,13" fill="#090F20" stroke="#00F5FF" stroke-width="1.5" filter="url(#dGlow)" />
+  <circle cx="450" cy="13" r="2.5" fill="#FF2A85">
+    <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite" />
+  </circle>
+</svg>

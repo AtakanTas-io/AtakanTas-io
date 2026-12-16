@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 176" width="440" height="176" role="img" aria-label="LeetCode Solutions Archive Card">
+  <defs>
+    <linearGradient id="lcBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080B18" />
+      <stop offset="100%" stop-color="#18120B" />
+    </linearGradient>
+    <filter id="lcGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.2" result="b" />
+      <feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+  </defs>
+  <style>
+    .mono { font-family: ui-monospace, 'Cascadia Code', 'Fira Code', 'Consolas', 'Courier New', monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+  </style>
+
+  <rect x="1.2" y="1.2" width="437.6" height="173.6" rx="11" fill="url(#lcBg)" stroke="#FFB800" stroke-opacity="0.48" stroke-width="1.3" />
+  <rect x="1.2" y="1.2" width="437.6" height="3.2" rx="1.6" fill="#FFB800" />
+
+  <!-- Header Row -->
+  <circle cx="24" cy="28" r="3.5" fill="#FFB800" filter="url(#lcGlow)">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2.2s" repeatCount="indefinite" />
+  </circle>
+  <text x="36" y="31.5" class="mono" font-size="10" font-weight="700" fill="#FCD34D" letter-spacing="0.9">ALGORITHMS &amp; SQL // PRACTICE</text>
+  <text x="418" y="31.5" text-anchor="end" class="mono" font-size="10" fill="#475569">[05]</text>
+
+  <!-- Title -->
+  <text x="20" y="60" class="mono" font-size="19" font-weight="800" fill="#FFFFFF">LeetCode-Solutions</text>
+
+  <!-- Description -->
+  <g class="sans" font-size="12" fill="#CBD5E1">
+    <text x="20" y="84">Growing problem-solving archive in Python &amp; SQL</text>
+    <text x="20" y="102">covering arrays, strings, hash tables, two pointers,</text>
+    <text x="20" y="120">math foundations &amp; relational database queries.</text>
+  </g>
+
+  <!-- Bottom Row -->
+  <g class="mono" font-size="9.5" font-weight="700">
+    <rect x="20" y="138" width="60" height="22" rx="4" fill="#23190A" stroke="#FFB800" stroke-opacity="0.5" />
+    <text x="50" y="152.5" text-anchor="middle" fill="#FCD34D">PYTHON</text>
+
+    <rect x="86" y="138" width="44" height="22" rx="4" fill="#23190A" stroke="#FFB800" stroke-opacity="0.5" />
+    <text x="108" y="152.5" text-anchor="middle" fill="#FCD34D">SQL</text>
+
+    <rect x="136" y="138" width="84" height="22" rx="4" fill="#0D1E36" stroke="#00F5FF" stroke-opacity="0.45" />
+    <text x="178" y="152.5" text-anchor="middle" fill="#7DF9FF">ALGORITHMS</text>
+
+    <text x="418" y="153" text-anchor="end" font-size="10.5" fill="#FFB800">OPEN REPO →</text>
+  </g>
+</svg>

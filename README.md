@@ -1,141 +1,118 @@
 <div align="center">
 
-# Atakan Taş
+<!-- CYBERPUNK ANIMATED HERO BANNER -->
+<img src="./assets/cyber-hero.svg" width="100%" alt="Atakan Taş — Cyberpunk Network Automation & Cybersecurity Hero Banner" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=25&duration=2200&pause=650&color=38BDF8&center=true&vCenter=true&width=760&lines=Computer+Science+Student;Python+%26+FastAPI;Network+Automation;Cybersecurity;Building+NetMon" alt="Animated typing introduction" />
+<br />
 
+<!-- ANIMATED TERMINAL TYPING STREAM -->
+<a href="https://tasatakan.netlify.app/">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=2500&pause=700&color=00F5FF&center=true&vCenter=true&width=760&height=40&lines=root%40atakan-tas%3A~%24+building+NetMon+%2F%2F+agentless+network+ops;root%40atakan-tas%3A~%24+python+%2B+fastapi+%2B+network+automation;root%40atakan-tas%3A~%24+defensive+cybersecurity+%26+systems+engineering;root%40atakan-tas%3A~%24+applied+ai+%26+human-computer+interaction" alt="Animated typing stream" />
+</a>
+
+<!-- CYBER NAVIGATION BADGES -->
 <p>
-  <a href="https://tasatakan.netlify.app/"><img src="https://img.shields.io/badge/Live%20Portfolio-tasatakan.netlify.app-0F172A?style=for-the-badge&logo=netlify&logoColor=38BDF8" alt="Live Portfolio" /></a>
-  <a href="https://github.com/AtakanTas-io/portfolio"><img src="https://img.shields.io/badge/Portfolio%20Source-GitHub-111827?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio Source" /></a>
-  <a href="https://www.linkedin.com/in/atakan-ta%C5%9F-4824362a7/"><img src="https://img.shields.io/badge/LinkedIn-Atakan%20Ta%C5%9F-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://tasatakan.netlify.app/">
+    <img src="https://img.shields.io/badge/PORTFOLIO-tasatakan.netlify.app-0B1120?style=for-the-badge&logo=netlify&logoColor=00F5FF&labelColor=060A14" alt="Live Portfolio" />
+  </a>
+  <a href="https://github.com/AtakanTas-io/NetMon">
+    <img src="https://img.shields.io/badge/FLAGSHIP-NetMon-0B1120?style=for-the-badge&logo=python&logoColor=00FF9D&labelColor=060A14" alt="NetMon Repository" />
+  </a>
+  <a href="https://www.linkedin.com/in/atakan-ta%C5%9F-4824362a7/">
+    <img src="https://img.shields.io/badge/LINKEDIN-Connect-0B1120?style=for-the-badge&logo=linkedin&logoColor=FF2A85&labelColor=060A14" alt="LinkedIn Profile" />
+  </a>
+  <a href="mailto:tasatakan5@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-Transmit-0B1120?style=for-the-badge&logo=gmail&logoColor=A855F7&labelColor=060A14" alt="Email Contact" />
+  </a>
 </p>
 
-**Computer Science Student · Python & FastAPI · Network Automation · Cybersecurity**
+<img src="./assets/cyber-divider.svg" width="100%" alt="divider" />
+
+<!-- OPERATOR TERMINAL SYSINFO -->
+<img src="./assets/cyber-terminal.svg" width="100%" alt="Atakan Taş — Operator System Info Terminal" />
+
+<img src="./assets/cyber-divider.svg" width="100%" alt="divider" />
 
 </div>
 
----
-
-## 👨‍💻 About Me
-
-I'm a **Computer Science student** focused on building practical, testable software around **Python, backend development, network automation and cybersecurity**.
-
-I prefer projects that can be inspected, tested and explained clearly. My main project, **NetMon**, reflects that approach by combining network discovery, diagnostics, inventory, operational tooling and security-focused controls with automated testing.
-
-- 🔭 Building and improving **NetMon**
-- ⚙️ Working with **Python, FastAPI, SQL and network-management protocols**
-- 🧪 Interested in **automated testing, reliability and transparent system behavior**
-- 🛡️ Exploring **network engineering, backend systems and cybersecurity**
-- 📚 Practicing **algorithms and SQL** through LeetCode
-
----
-
-## 🚀 Featured Work
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🌐 NetMon
-
-**Agentless Network Discovery, Inventory & Operations Platform**
-
-A Python + FastAPI project for local/enterprise network visibility, diagnostics, normalized inventory, IPAM, security-oriented observations and operational tooling.
-
-**Verified highlights**
-- Agentless discovery and device classification evidence
-- WMI / WinRM inventory paths
-- SNMP switch-port mapping
-- IPAM and conflict detection
-- NCM backup / diff workflow
-- RBAC and security-focused tests
-- GitHub Actions test matrix on Python 3.10–3.13
-
-[View repository →](https://github.com/AtakanTas-io/NetMon)
-
-</td>
-<td width="50%" valign="top">
-
-### 🔐 Cybersecurity Lab
-
-**Authentication Defense Simulation**
-
-A local Python learning lab comparing weak and protected authentication flows with rate limiting, temporary IP blocking and password-policy checks.
-
-The project is intentionally scoped as an **educational simulation**, not a production security gateway.
-
-[View repository →](https://github.com/AtakanTas-io/Siber-Proje)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🧠 PDR Assistant Prototype
-
-A **Streamlit + Google Generative AI** prototype exploring an academic guidance/chatbot interface with an embedded domain knowledge base.
-
-It is documented as a software prototype and not presented as an official or clinical service.
-
-[View repository →](https://github.com/AtakanTas-io/pdrBot)
-
-</td>
-<td width="50%" valign="top">
-
-### 🧩 LeetCode Solutions
-
-My growing practice repository for **Python algorithms and SQL**.
-
-Current topics include arrays, strings, hash tables, two pointers, math and database exercises.
-
-[View repository →](https://github.com/AtakanTas-io/LeetCode-Solutions)
-
-</td>
-</tr>
-</table>
-
----
-
-## 🧰 Tech I Use in My Repositories
+### `// 01` Featured Operations
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,fastapi,js,html,css,sqlite,mysql,git,github,vscode,powershell&theme=dark" alt="Technology icons" />
+<!-- FLAGSHIP FULL-WIDTH ANIMATED CARD -->
+<a href="https://github.com/AtakanTas-io/NetMon">
+  <img src="./assets/card-netmon.svg" width="100%" alt="NetMon — Agentless Network Discovery, Inventory & Operations Platform" />
+</a>
 
-<br/><br/>
+<p>
+  <a href="https://github.com/AtakanTas-io/NetMon/actions/workflows/lint.yml"><img src="https://github.com/AtakanTas-io/NetMon/actions/workflows/lint.yml/badge.svg" alt="NetMon Lint" /></a>
+  <a href="https://github.com/AtakanTas-io/NetMon/actions/workflows/security.yml"><img src="https://github.com/AtakanTas-io/NetMon/actions/workflows/security.yml/badge.svg" alt="NetMon Security" /></a>
+  <img src="https://img.shields.io/badge/Python-3.11--3.13-0B1120?style=flat&logo=python&logoColor=00F5FF&labelColor=060A14" alt="Python 3.11 to 3.13" />
+  <img src="https://img.shields.io/badge/License-MIT-0B1120?style=flat&labelColor=060A14&color=00FF9D" alt="MIT License" />
+</p>
 
-<img src="https://img.shields.io/badge/Networking-SNMP%20%7C%20WMI%20%7C%20WinRM%20%7C%20Nmap-0F172A?style=flat-square" alt="Networking tools" />
-<img src="https://img.shields.io/badge/Testing-pytest-0F172A?style=flat-square&logo=pytest" alt="pytest" />
-<img src="https://img.shields.io/badge/API-FastAPI-0F172A?style=flat-square&logo=fastapi" alt="FastAPI" />
-<img src="https://img.shields.io/badge/Desktop-PyWebView-0F172A?style=flat-square" alt="PyWebView" />
+<!-- 2x2 CLICKABLE CYBER BENTO GRID -->
+<p>
+  <a href="https://github.com/AtakanTas-io/PythonLibrary">
+    <img src="./assets/card-pythonlibrary.svg" width="49%" alt="PythonLibrary — Modular Python Automation Toolkit & CLI" />
+  </a>
+  <a href="https://github.com/AtakanTas-io/Siber-Proje">
+    <img src="./assets/card-siber.svg" width="49%" alt="Siber-Proje — Authentication Defense Lab" />
+  </a>
+</p>
+
+<p>
+  <a href="https://github.com/AtakanTas-io/pdrBot">
+    <img src="./assets/card-pdrbot.svg" width="49%" alt="pdrBot — PDR Digital Assistant Prototype" />
+  </a>
+  <a href="https://github.com/AtakanTas-io/LeetCode-Solutions">
+    <img src="./assets/card-leetcode.svg" width="49%" alt="LeetCode-Solutions — Python & SQL Practice Archive" />
+  </a>
+</p>
+
+<sub>Also check out the IDE-inspired <a href="https://github.com/AtakanTas-io/portfolio"><b>Portfolio Source</b></a> powering <a href="https://tasatakan.netlify.app/"><b>tasatakan.netlify.app</b></a>.</sub>
+
+<br /><br />
+
+<img src="./assets/cyber-divider.svg" width="100%" alt="divider" />
 
 </div>
 
----
-
-## 📊 GitHub Activity
+### `// 02` Tech Arsenal
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=AtakanTas-io&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AtakanTas-io&layout=compact&hide_border=true&theme=transparent" alt="Top languages" />
+<img src="./assets/cyber-stack.svg" width="100%" alt="Verified Tech Arsenal Matrix" />
 
-<br/>
+<br />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=AtakanTas-io&theme=github-compact&hide_border=true&area=true" alt="GitHub contribution activity graph" />
+<img src="https://skillicons.dev/icons?i=python,fastapi,js,html,css,sqlite,mysql,linux,git,github,vscode,powershell,netlify&theme=dark" alt="Skill Icons" />
+
+<br /><br />
+
+<img src="./assets/cyber-divider.svg" width="100%" alt="divider" />
 
 </div>
 
----
-
-## 🎯 Current Focus
-
-`Network Automation` · `Backend Engineering` · `Cybersecurity` · `Python` · `SQL` · `Testing`
+### `// 03` Telemetry & Contribution Grid
 
 <div align="center">
 
-[**NetMon**](https://github.com/AtakanTas-io/NetMon) • [**Live Portfolio**](https://tasatakan.netlify.app/) • [**Portfolio Source**](https://github.com/AtakanTas-io/portfolio) • [**LinkedIn**](https://www.linkedin.com/in/atakan-ta%C5%9F-4824362a7/)
+<p>
+  <img height="158" src="https://github-readme-stats.vercel.app/api?username=AtakanTas-io&show_icons=true&hide_rank=true&hide=issues,contribs&bg_color=0B1120&title_color=00F5FF&icon_color=FF2A85&text_color=E2E8F0&border_color=1E293B&border_radius=10" alt="Atakan Taş GitHub Stats" />
+  <img height="158" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AtakanTas-io&layout=compact&langs_count=6&bg_color=0B1120&title_color=00F5FF&text_color=E2E8F0&border_color=1E293B&border_radius=10" alt="Top Languages" />
+</p>
 
-<sub>Profile claims are intentionally limited to technologies and projects represented in my public repositories.</sub>
+<!-- ANIMATED CYBERPUNK CONTRIBUTION SNAKE (AUTO-UPDATED DAILY VIA GITHUB ACTIONS) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AtakanTas-io/AtakanTas-io/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AtakanTas-io/AtakanTas-io/output/github-snake.svg" />
+  <img alt="Animated GitHub Contribution Snake" src="https://raw.githubusercontent.com/AtakanTas-io/AtakanTas-io/output/github-snake-dark.svg" width="100%" />
+</picture>
+
+<br /><br />
+
+<!-- ANIMATED CYBERPUNK WAVE FOOTER -->
+<img src="./assets/cyber-footer.svg" width="100%" alt="End of Transmission — Atakan Taş" />
 
 </div>
