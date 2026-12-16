@@ -45,8 +45,10 @@
 </a>
 
 <p>
+  <a href="https://github.com/AtakanTas-io/NetMon/actions/workflows/ci.yml"><img src="https://github.com/AtakanTas-io/NetMon/actions/workflows/ci.yml/badge.svg" alt="NetMon CI" /></a>
   <a href="https://github.com/AtakanTas-io/NetMon/actions/workflows/lint.yml"><img src="https://github.com/AtakanTas-io/NetMon/actions/workflows/lint.yml/badge.svg" alt="NetMon Lint" /></a>
   <a href="https://github.com/AtakanTas-io/NetMon/actions/workflows/security.yml"><img src="https://github.com/AtakanTas-io/NetMon/actions/workflows/security.yml/badge.svg" alt="NetMon Security" /></a>
+  <a href="https://atakantas-io.github.io/NetMon/"><img src="https://github.com/AtakanTas-io/NetMon/actions/workflows/docs.yml/badge.svg" alt="NetMon Docs" /></a>
   <img src="https://img.shields.io/badge/Python-3.11--3.13-0B1120?style=flat&logo=python&logoColor=00F5FF&labelColor=060A14" alt="Python 3.11 to 3.13" />
   <img src="https://img.shields.io/badge/License-MIT-0B1120?style=flat&labelColor=060A14&color=00FF9D" alt="MIT License" />
 </p>
